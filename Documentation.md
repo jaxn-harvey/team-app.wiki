@@ -4,10 +4,10 @@
 
 4/2/2026
 * Jackson saved a public key in GCP and shared it with Dr. Cumbie. 
-** Added secrets and variables to GitHub. 
-** Added yml workflow, seems to be working
+* * Added secrets and variables to GitHub. 
+* * Added yml workflow, seems to be working
 * Kaden
-** Drafted milestones
-** Issues
-** Updated ReadMe 
+* * Drafted milestones
+* * Issues
+* * Updated ReadMe 
 [#1]
