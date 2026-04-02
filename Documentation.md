@@ -6,6 +6,7 @@
 * Jackson saved a public key in GCP and shared it with Dr. Cumbie. 
   * Added secrets and variables to GitHub. 
   * Added yml workflow, seems to be working
+  * Enabled docs page in about section
 * Kaden
   * Drafted milestones
   * Issues
