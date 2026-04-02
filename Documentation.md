@@ -4,4 +4,5 @@
 
 4/2/2026
 * Jackson saved a public key in GCP and shared it with Dr. Cumbie. He added secrets and variables to GitHub. 
-* Kaden drafted milestones, issue, updated ReadMe #1
+* Kaden drafted milestones, issue, updated ReadMe 
+[#1]
