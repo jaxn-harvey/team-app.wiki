@@ -18,3 +18,5 @@
 * Jackson
   * Shared client data with team
   * 
+* Kaden
+  * Created a checklist for easy progress tracking
