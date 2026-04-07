@@ -22,3 +22,4 @@
   * Confirmed shoalsdiningguide.barrycumbie.com assigned project IP address
 * Kaden
   * Created a checklist for easy progress tracking. [#2](https://github.com/jaxn-harvey/team-app/issues/2)
+  * Created a wireframe for the initial design
