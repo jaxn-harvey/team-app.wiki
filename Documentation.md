@@ -13,4 +13,7 @@
   * Drafted milestones
   * Issues, linked issue
   * Updated ReadMe 
-[#1]
+
+4/7/2026
+* Jackson
+  * * Added client data to repo
