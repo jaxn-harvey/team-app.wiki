@@ -20,4 +20,4 @@
   * Created client documentation
   * Emailed question about SSL and domain name
 * Kaden
-  * Created a checklist for easy progress tracking
+  * Created a checklist for easy progress tracking. [#2](https://github.com/jaxn-harvey/team-app/issues/2)
