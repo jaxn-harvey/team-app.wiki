@@ -19,6 +19,7 @@
   * Created client documentation [#3](https://github.com/jaxn-harvey/team-app/issues/3)
   * Confirmed shoalsdiningguide.barrycumbie.com assigned project IP address
   * SSL and certbot configured, https://shoalsdiningguide.barrycumbie.com is working
+  * Linked member accounts in ReadMe
 * Kaden
   * Created a checklist for easy progress tracking. [#2](https://github.com/jaxn-harvey/team-app/issues/2)
   * Created a wireframe for the initial design
