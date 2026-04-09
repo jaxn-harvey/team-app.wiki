@@ -23,3 +23,7 @@
 * Kaden
   * Created a checklist for easy progress tracking. [#2](https://github.com/jaxn-harvey/team-app/issues/2)
   * Created a wireframe for the initial design
+4/9/2026
+* Jackson
+  * Tagged professor for directions about MongoDB and Render [#4](https://github.com/jaxn-harvey/team-app/issues/4)
+* Kaden
