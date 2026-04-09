@@ -30,5 +30,7 @@
   * Created issue for Map UI resources [#5](https://github.com/jaxn-harvey/team-app/issues/5)
   * Created assets folder, uploaded logo and some images
 * Kaden
+  * Kaden
   * Created the Design Wiki for documenting all design decisions and plans [WIKI](https://github.com/jaxn-harvey/team-app/wiki/App-Design)
   * Created Dev branch and additional work branches [DEV](https://github.com/jaxn-harvey/team-app/tree/dev)
+  * Created the initial front-end for the webpage. Created a Map API, CSS, and JS [Commit](https://github.com/jaxn-harvey/team-app/commit/ba00c24fa998941c59a41a2c789ed1240d10d16b)
