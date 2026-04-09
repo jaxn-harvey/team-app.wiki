@@ -1,8 +1,8 @@
-3/31/2026
+### 3/31/2026
 * Jackson created a repo, added collaborators, created GCP VM (reserved external IP, nginx, pm2)
 * Kaden reviewed point requirements, drafted plan
 
-4/2/2026
+### 4/2/2026
 * Jackson
   * Created keys
   * Added secrets and variables to GitHub. 
@@ -14,7 +14,7 @@
   * Issues, linked issue
   * Updated ReadMe 
 
-4/7/2026
+### 4/7/2026
 * Jackson
   * Created client documentation [#3](https://github.com/jaxn-harvey/team-app/issues/3)
   * Confirmed shoalsdiningguide.barrycumbie.com assigned project IP address
@@ -24,7 +24,7 @@
   * Created a checklist for easy progress tracking. [#2](https://github.com/jaxn-harvey/team-app/issues/2)
   * Created a wireframe for the initial design
 
-4/9/2026
+### 4/9/2026
 * Jackson
   * Tagged professor for directions about MongoDB and Render [#4](https://github.com/jaxn-harvey/team-app/issues/4)
   * Created issue for Map UI resources [#5](https://github.com/jaxn-harvey/team-app/issues/5)
