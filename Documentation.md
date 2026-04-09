@@ -29,3 +29,5 @@
   * Tagged professor for directions about MongoDB and Render [#4](https://github.com/jaxn-harvey/team-app/issues/4)
   * Created issue for Map UI resources [#5](https://github.com/jaxn-harvey/team-app/issues/5)
 * Kaden
+  * Created the Design Wiki for documenting all design decisions and plans [WIKI](https://github.com/jaxn-harvey/team-app/wiki/App-Design)
+  * Created Dev branch and additional work branches [DEV](https://github.com/jaxn-harvey/team-app/tree/dev)
