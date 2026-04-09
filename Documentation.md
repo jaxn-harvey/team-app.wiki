@@ -29,6 +29,7 @@
   * Tagged professor for directions about MongoDB and Render [#4](https://github.com/jaxn-harvey/team-app/issues/4)
   * Created issue for Map UI resources [#5](https://github.com/jaxn-harvey/team-app/issues/5)
   * Created assets folder, uploaded logo and some images
+  * Connected to MongoDB cluster, updated MongoDB info (no longer connected to class database)
 * Kaden
   * Kaden
   * Created the Design Wiki for documenting all design decisions and plans [WIKI](https://github.com/jaxn-harvey/team-app/wiki/App-Design)
