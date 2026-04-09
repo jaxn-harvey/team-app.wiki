@@ -27,4 +27,5 @@
 4/9/2026
 * Jackson
   * Tagged professor for directions about MongoDB and Render [#4](https://github.com/jaxn-harvey/team-app/issues/4)
+  * Created issue for Map UI resources [#5](https://github.com/jaxn-harvey/team-app/issues/5)
 * Kaden
