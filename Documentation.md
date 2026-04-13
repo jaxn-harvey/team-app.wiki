@@ -45,6 +45,7 @@
   * Map locations fixed and accurate to restaurant locations: [Map location fixes](https://github.com/jaxn-harvey/team-app/commit/ca6b35121433e8acb4c625ebe7a4f2bfe65bbfe4)
   * Corrected map pop-up links to go to restaurant page: [More map tweaks + linking fix](https://github.com/jaxn-harvey/team-app/commit/e372c1e542c25dfc7dbde972ffc04358abc54832)
   * Changed the overall color scheme to a lighter tone to match client specifications. Fixed bugs that appeared after initial design changes: [General design fixes + page bug fixes](https://github.com/jaxn-harvey/team-app/commit/706df97d3e989b356ad0528463d45862f8643438)
+  * Removed unnecessary features and pages: [Removed unneeded features](https://github.com/jaxn-harvey/team-app/commit/cb641ee25eece887eb8490a89c38b5b91580824d)
 
 
 
