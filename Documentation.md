@@ -36,3 +36,15 @@
   * Created the Design Wiki for documenting all design decisions and plans [WIKI](https://github.com/jaxn-harvey/team-app/wiki/App-Design)
   * Created Dev branch and additional work branches [DEV](https://github.com/jaxn-harvey/team-app/tree/dev)
   * Created the initial front-end for the webpage. Created a Map API, CSS, and JS [Commit](https://github.com/jaxn-harvey/team-app/commit/ba00c24fa998941c59a41a2c789ed1240d10d16b)
+
+### 4/13/2026
+* Kaden 
+  * Worked on dev branch to rework the front-end appearance and laying ground work for future features (Admin login/crud operations)
+  * Reworked existing frontend to match client specifications: [Drastic overhaul of page contents](https://github.com/jaxn-harvey/team-app/commit/ce9e11994217592b173db7c7d5376671a691952e)
+  * Worked on map API issues and fixed location names: [Map tweak and nameing fix](https://github.com/jaxn-harvey/team-app/commit/38aa2770c7ff665fed445a33aaaf82aab12992ac)
+  * Map locations fixed and accurate to restaurant locations: [Map location fixes](https://github.com/jaxn-harvey/team-app/commit/ca6b35121433e8acb4c625ebe7a4f2bfe65bbfe4)
+  * Corrected map pop-up links to go to restaurant page: [More map tweaks + linking fix](https://github.com/jaxn-harvey/team-app/commit/e372c1e542c25dfc7dbde972ffc04358abc54832)
+  * Changed the overall color scheme to a lighter tone to match client specifications. Fixed bugs that appeared after initial design changes: [General design fixes + page bug fixes](https://github.com/jaxn-harvey/team-app/commit/706df97d3e989b356ad0528463d45862f8643438)
+
+
+
