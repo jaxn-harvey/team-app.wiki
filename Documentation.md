@@ -47,5 +47,8 @@
   * Changed the overall color scheme to a lighter tone to match client specifications. Fixed bugs that appeared after initial design changes: [General design fixes + page bug fixes](https://github.com/jaxn-harvey/team-app/commit/706df97d3e989b356ad0528463d45862f8643438)
   * Removed unnecessary features and pages: [Removed unneeded features](https://github.com/jaxn-harvey/team-app/commit/cb641ee25eece887eb8490a89c38b5b91580824d)
 
-
-
+### 4/14/2026
+* Jackson
+  * Sent client a link to Render instance, updated repo about link with [Render link](https://team-app-3m8u.onrender.com/)
+  * Presented 3D printed QR code for website to group
+  
