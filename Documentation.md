@@ -51,4 +51,5 @@
 * Jackson
   * Sent client a link to Render instance, updated repo about link with [Render link](https://team-app-3m8u.onrender.com/)
   * Presented 3D printed QR code for website to group
+  * Disk space on GCP [#7](https://github.com/jaxn-harvey/team-app/issues/7)
   
