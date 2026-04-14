@@ -50,6 +50,7 @@
 ### 4/14/2026
 * Jackson
   * Sent client a link to Render instance, updated repo about link with [Render link](https://team-app-3m8u.onrender.com/)
+  * Communicated with client about number of images [#8](https://github.com/jaxn-harvey/team-app/issues/3?issue=jaxn-harvey%7Cteam-app%7C8)
   * Presented 3D printed QR code for website to group
   * Disk space on GCP [#7](https://github.com/jaxn-harvey/team-app/issues/7)
   
