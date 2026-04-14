@@ -57,6 +57,9 @@
   * Retroactively made render instance issue for reference [#10](https://github.com/jaxn-harvey/team-app/issues/10)
 * Alex
   *worked on backend for the CRUD. added a .env
+* Kaden 
+  * Created 3 new branches (feature1 - feature3) for ease of creation of required and experimental features.
+  * Created the language framework [#12](https://github.com/jaxn-harvey/team-app/issues/12) and commited to feature2 branch [Language framework implementation (EN/ESP)](446e2a99521001592f009a0d6972b181c7015578). It will be pushed to dev for testing and to main upon success.
 
 
   
