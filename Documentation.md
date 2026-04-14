@@ -55,4 +55,8 @@
   * Disk space on GCP [#7](https://github.com/jaxn-harvey/team-app/issues/7) appears ok
   * Added links to Wiki footer
   * Retroactively made render instance issue for reference [#10](https://github.com/jaxn-harvey/team-app/issues/10)
+* Alex
+  *worked on backend for the CRUD. added a .env
+
+
   
