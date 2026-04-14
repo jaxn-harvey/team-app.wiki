@@ -53,4 +53,5 @@
   * Communicated with client about number of images [#8](https://github.com/jaxn-harvey/team-app/issues/3?issue=jaxn-harvey%7Cteam-app%7C8)
   * Presented 3D printed website QR code to group [#9](https://github.com/jaxn-harvey/team-app/issues/9)
   * Disk space on GCP [#7](https://github.com/jaxn-harvey/team-app/issues/7) appears ok
+  * Added links to Wiki footer
   
