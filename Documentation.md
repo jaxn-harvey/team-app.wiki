@@ -67,6 +67,6 @@
   * Created pull request for [feature2 to dev](https://github.com/jaxn-harvey/team-app/pull/15)
 
 * Alex
-  *Finished the admin login page, Implemented it with app.mjs
+  * Finished the admin login page, Implemented it with app.mjs
 
   
