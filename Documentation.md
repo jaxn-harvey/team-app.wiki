@@ -65,7 +65,7 @@
   * Upload banner image
   * Edited local .env, updated GCP .env with JWT_SECRET and PORT value
   * Created pull request for [feature2 to dev](https://github.com/jaxn-harvey/team-app/pull/15)
-  * Began process for AuthN, not successful
+  * Began process for AuthN, not successful. Removed several file additions
 
 * Alex
   * Finished the admin login page, Implemented it with app.mjs
