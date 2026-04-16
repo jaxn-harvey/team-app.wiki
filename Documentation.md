@@ -63,7 +63,7 @@
 ### 4/16/2026
 * Jackson
   * Upload banner image
-  * Edited local .env, updated GCP .env with JWT_SECRET and PORT value
+  * Edited local .env, updated GCP .env with JWT_SECRET and PORT value (unnecessary?)
   * Created pull request for [feature2 to dev](https://github.com/jaxn-harvey/team-app/pull/15)
   * Began process for AuthN, not successful. Removed several file additions
 
