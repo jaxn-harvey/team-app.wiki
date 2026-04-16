@@ -60,6 +60,9 @@
 * Kaden 
   * Created 3 new branches (feature1 - feature3) for ease of creation of required and experimental features.
   * Created the language framework [#12](https://github.com/jaxn-harvey/team-app/issues/12) and commited to feature2 branch [Language framework implementation (EN/ESP)](446e2a99521001592f009a0d6972b181c7015578). It will be pushed to dev for testing and to main upon success.
-
+### 4/16/2026
+* Jackson
+  * Upload banner image
+  * Edited local .env, updated GCP .env with JWT_SECRET and PORT value
 
   
