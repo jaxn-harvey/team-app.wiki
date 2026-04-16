@@ -64,5 +64,6 @@
 * Jackson
   * Upload banner image
   * Edited local .env, updated GCP .env with JWT_SECRET and PORT value
+  * Created pull request for [feature2 to dev](https://github.com/jaxn-harvey/team-app/pull/15)
 
   
