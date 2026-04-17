@@ -68,8 +68,13 @@
   * Began process for AuthN, not successful. Removed several file additions
 
 * Alex
-  * Finished the admin login page, Implemented it with app.mjs
+  * Finished the admin login page, implemented it with app.mjs
+
 * Kaden 
-  *
+  * Reviewed and pushed the language framework to dev. [Merge pull request](https://github.com/jaxn-harvey/team-app/commit/0957f2bf22022ba45f4513bba30068698c2e8d61) 
+  * Created email/contact websocket feature. [Functioning contact form/websockets + minor bug fixes](https://github.com/jaxn-harvey/team-app/commit/106502cbe37f1ca33f3b42ba7cbecbdf72f43547)
+  * Created implementation and debugging documentation for the email/contact websocket. [DEBUG](https://github.com/jaxn-harvey/team-app/issues/18) [IMPLEMENTATION](https://github.com/jaxn-harvey/team-app/issues/17)
+  * Created pull request from feature2 to dev. (Experimented with Copilot) [Pull Request 19](https://github.com/jaxn-harvey/team-app/pull/19/) 
+
 
   
