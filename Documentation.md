@@ -75,6 +75,8 @@
   * Created email/contact websocket feature. [Functioning contact form/websockets + minor bug fixes](https://github.com/jaxn-harvey/team-app/commit/106502cbe37f1ca33f3b42ba7cbecbdf72f43547)
   * Created implementation and debugging documentation for the email/contact websocket. [DEBUG](https://github.com/jaxn-harvey/team-app/issues/18) [IMPLEMENTATION](https://github.com/jaxn-harvey/team-app/issues/17)
   * Created pull request from feature2 to dev. (Experimented with Copilot) [Pull Request 19](https://github.com/jaxn-harvey/team-app/pull/19/) 
+  * Fixed merge errors caused by Copilot in the DEV branch. [Merge Fixes 1](https://github.com/jaxn-harvey/team-app/commit/082800ab2bf8b6c9dde972dacc3617f3d7a38dce)
+  * Went ahead and pushed feature1 to dev to test/implement the login feature. [Merge pull request from jaxn-harvey/feature1](https://github.com/jaxn-harvey/team-app/commit/1d62828e629e4e673fb636cdc4daf01f3606b7b4)
 
 
   
