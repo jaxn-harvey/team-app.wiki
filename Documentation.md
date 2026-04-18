@@ -60,6 +60,7 @@
 * Kaden 
   * Created 3 new branches (feature1 - feature3) for ease of creation of required and experimental features.
   * Created the language framework [#12](https://github.com/jaxn-harvey/team-app/issues/12) and commited to feature2 branch [Language framework implementation (EN/ESP)](446e2a99521001592f009a0d6972b181c7015578). It will be pushed to dev for testing and to main upon success.
+
 ### 4/16/2026
 * Jackson
   * Upload banner image
@@ -78,5 +79,7 @@
   * Fixed merge errors caused by Copilot in the DEV branch. [Merge Fixes 1](https://github.com/jaxn-harvey/team-app/commit/082800ab2bf8b6c9dde972dacc3617f3d7a38dce)
   * Went ahead and pushed feature1 to dev to test/implement the login feature. [Merge pull request from jaxn-harvey/feature1](https://github.com/jaxn-harvey/team-app/commit/1d62828e629e4e673fb636cdc4daf01f3606b7b4)
 
-
+### 4/18/2026
+* Jackson
+  * Added Kaden as a collaborator the MongoDB project
   
