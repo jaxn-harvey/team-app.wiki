@@ -91,4 +91,5 @@
     * Allowed for search by only live music feature.
     * Fixed login issues/errors in both display and session tokens.
   * Here is the initial commit: [MASSIVE PUSH, admin rework with hardcoded cred for test.](https://github.com/jaxn-harvey/team-app/commit/4e05d72da423431417a5035d115c25ca840a6e1c)
+  * Changed hardcoded login values and connected to the database. UNSECURE AND NEEDS TO BE UPDATED WITH HASHING. [mongodb connect for users, UNSECURE/UPDATE](https://github.com/jaxn-harvey/team-app/commit/0d149a1f474a2be91f797c26d1ff5b685f17269f)
   
