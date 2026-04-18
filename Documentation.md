@@ -82,4 +82,13 @@
 ### 4/18/2026
 * Jackson
   * Added Kaden as a collaborator the MongoDB project
+* Kaden 
+  * Updated and reworked Dev page with an updated:
+    * Admin login page with hardcoded credentials to log in with. 
+    * Admin dashboard removed. Reworked into restaurant page.
+    * Some features can only be seen by the admin.
+    * Reworked restaurant admin input page with appropriate inputs.
+    * Allowed for search by only live music feature.
+    * Fixed login issues/errors in both display and session tokens.
+    * Here is the initial commit: [MASSIVE PUSH, admin rework with hardcoded cred for test.](https://github.com/jaxn-harvey/team-app/commit/4e05d72da423431417a5035d115c25ca840a6e1c)
   
