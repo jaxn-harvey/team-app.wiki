@@ -84,6 +84,7 @@
   * Added Kaden as a collaborator in the MongoDB project
   * Experimented with Python Selenium bot for automated testing, created issue [#21](https://github.com/jaxn-harvey/team-app/issues/21)
   * Addressed Render deployment issue by adding JWT_SECRET environment variable
+  * Added a gif to dev branch ReadMe
 * Kaden 
   * Updated and reworked Dev page with an updated:
     * Admin login page with hardcoded credentials to log in with. 
