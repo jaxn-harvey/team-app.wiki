@@ -97,13 +97,13 @@
   * Changed hardcoded login values and connected to the database. UNSECURE AND NEEDS TO BE UPDATED WITH HASHING. [mongodb connect for users, UNSECURE/UPDATE](https://github.com/jaxn-harvey/team-app/commit/0d149a1f474a2be91f797c26d1ff5b685f17269f)
   * Changed code/database. Site reads off database to display locations. Tested and allows adding/deleting dynamically: [Rests read off mongo, admin adding works](https://github.com/jaxn-harvey/team-app/commit/083c91cb4b44255e8c86dc99f4629bd4f86a6cff)
 
-### 4/19/26
+### 4/19/2026
 * Kaden
   * Fixed image issues in the site, images should now display: [#22](https://github.com/jaxn-harvey/team-app/issues/22)
   * Added edit feature to the admin dashboard: [Images fixed](https://github.com/jaxn-harvey/team-app/commit/a77370f86d6f12414d49dfb5c221633a2624ba4a)
   * Fixed password hashing/security/mongodb: [#23](https://github.com/jaxn-harvey/team-app/issues/23) [Password hashing fix](https://github.com/jaxn-harvey/team-app/commit/d2bed92e1e1d495c08adc0a3f74f4b226a878c09)
 
-### 4/20/26
+### 4/20/2026
   * Kaden
     * Added features to meet requirements of Development & Architecture box (not 0Auth2) + fixed errors in map API + updated entries: [Advanced Architecture reqs, map fixes](https://github.com/jaxn-harvey/team-app/commit/f83152be19e0e821e78768ed739282d0a54b4e6a)
     * Added features to meet requirements of DevOps & Infrastructure box [More reqs, log/monitoring/infra](https://github.com/jaxn-harvey/team-app/commit/3cd883826c7d4540a702e69c994b1aa104f98c05)
