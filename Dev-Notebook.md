@@ -104,4 +104,5 @@
   * Fixed password hashing/security/mongodb: [#23](https://github.com/jaxn-harvey/team-app/issues/23) [Password hashing fix](https://github.com/jaxn-harvey/team-app/commit/d2bed92e1e1d495c08adc0a3f74f4b226a878c09)
 
 ### 4/20/26
-  * Added features to meet requirements of Development & Architecture box + fixed errors in map API + updated entries: [Advanced Architecture reqs, map fixes](https://github.com/jaxn-harvey/team-app/commit/f83152be19e0e821e78768ed739282d0a54b4e6a)
+  * Added features to meet requirements of Development & Architecture box (not 0Auth2) + fixed errors in map API + updated entries: [Advanced Architecture reqs, map fixes](https://github.com/jaxn-harvey/team-app/commit/f83152be19e0e821e78768ed739282d0a54b4e6a)
+  * Added features to meet requirements of DevOps & Infrastructure box [More reqs, log/monitoring/infra](https://github.com/jaxn-harvey/team-app/commit/3cd883826c7d4540a702e69c994b1aa104f98c05)
