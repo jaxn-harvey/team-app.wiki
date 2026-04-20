@@ -102,3 +102,6 @@
   * Fixed image issues in the site, images should now display: [#22](https://github.com/jaxn-harvey/team-app/issues/22)
   * Added edit feature to the admin dashboard: [Images fixed](https://github.com/jaxn-harvey/team-app/commit/a77370f86d6f12414d49dfb5c221633a2624ba4a)
   * Fixed password hashing/security/mongodb: [#23](https://github.com/jaxn-harvey/team-app/issues/23) [Password hashing fix](https://github.com/jaxn-harvey/team-app/commit/d2bed92e1e1d495c08adc0a3f74f4b226a878c09)
+
+### 4/20/26
+  * Added features to meet requirements of Development & Architecture box + fixed errors in map API + updated entries: [Advanced Architecture reqs, map fixes](https://github.com/jaxn-harvey/team-app/commit/f83152be19e0e821e78768ed739282d0a54b4e6a)
