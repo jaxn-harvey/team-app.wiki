@@ -109,3 +109,4 @@
     * Added features to meet requirements of DevOps & Infrastructure box [More reqs, log/monitoring/infra](https://github.com/jaxn-harvey/team-app/commit/3cd883826c7d4540a702e69c994b1aa104f98c05)
     * Did usability test and got needed results [#24](https://github.com/jaxn-harvey/team-app/issues/24)
     * Fixed login bugs: [login fixes](https://github.com/jaxn-harvey/team-app/commit/65f1d85e26219ecfb4a415a874a6f2d39f40839d)
+    * Created website study issue with the document I forgot to put in; this was our initial website base design [#25](https://github.com/jaxn-harvey/team-app/issues/25)
