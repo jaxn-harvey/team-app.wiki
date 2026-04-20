@@ -96,4 +96,8 @@
   * Here is the initial commit: [MASSIVE PUSH, admin rework with hardcoded cred for test.](https://github.com/jaxn-harvey/team-app/commit/4e05d72da423431417a5035d115c25ca840a6e1c)
   * Changed hardcoded login values and connected to the database. UNSECURE AND NEEDS TO BE UPDATED WITH HASHING. [mongodb connect for users, UNSECURE/UPDATE](https://github.com/jaxn-harvey/team-app/commit/0d149a1f474a2be91f797c26d1ff5b685f17269f)
   * Changed code/database. Site reads off database to display locations. Tested and allows adding/deleting dynamically: [Rests read off mongo, admin adding works](https://github.com/jaxn-harvey/team-app/commit/083c91cb4b44255e8c86dc99f4629bd4f86a6cff)
-  
+
+### 4/19/26
+* Kaden
+  * Fixed image issues in the site, images should now display: [#22](https://github.com/jaxn-harvey/team-app/issues/22)
+  * Added edit feature to the admin dashboard: [Images fixed](https://github.com/jaxn-harvey/team-app/commit/a77370f86d6f12414d49dfb5c221633a2624ba4a)
