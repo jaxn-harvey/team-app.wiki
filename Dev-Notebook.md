@@ -112,3 +112,4 @@
     * Created website study issue with the document I forgot to put in; this was our initial website base design [#25](https://github.com/jaxn-harvey/team-app/issues/25)
     * Implemented the suggested fixes and solutions based on usability testing: [General fixes from usability test + address field fix](https://github.com/jaxn-harvey/team-app/commit/75f845304be130639e6459d02b4539f54a0f34cf)
     * Made flow schematic page documentation: [#26](https://github.com/jaxn-harvey/team-app/issues/26)
+    * Created a longer design documentation for the latest setup: [App Design](https://github.com/jaxn-harvey/team-app/wiki/App-Design)
