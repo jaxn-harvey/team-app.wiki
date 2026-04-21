@@ -116,8 +116,9 @@
 
 ### 4/21/2026
   * Jackson
-    * Drafted evidence two issues for project boxes ([DevOps & Infrastructure Evidence](https://github.com/jaxn-harvey/team-app/issues/32), [Development and Architecture](https://github.com/jaxn-harvey/team-app/issues/31))
+    * Drafted evidence two issues for project boxes ([DevOps & Infrastructure Evidence](https://github.com/jaxn-harvey/team-app/issues/32), [Development and Architecture Evidence](https://github.com/jaxn-harvey/team-app/issues/31))
     * Approved pull request
+    * Requested a review from client
     * Updated ReadMe, adding links to project box evidence issues
     * Resized images to upload to MongoDB database through the website
   * Alex
