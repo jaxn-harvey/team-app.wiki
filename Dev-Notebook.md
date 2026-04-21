@@ -118,3 +118,9 @@
   * Jackson
     * Creating evidence issues for project boxes ([DevOps & Infrastructure Evidence](https://github.com/jaxn-harvey/team-app/issues/32), etc)
     * Approved pull request
+
+### 4/21/2026
+  * Alex
+     * Tested the program
+     * Attempted to fix some errors.
+      
