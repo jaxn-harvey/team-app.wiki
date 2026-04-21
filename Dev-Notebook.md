@@ -114,14 +114,12 @@
     * Made flow schematic page documentation: [#26](https://github.com/jaxn-harvey/team-app/issues/26)
     * Created a longer design documentation for the latest setup: [App Design](https://github.com/jaxn-harvey/team-app/wiki/App-Design)
 
-### 4/20/2026
+### 4/21/2026
   * Jackson
     * Drafted evidence two issues for project boxes ([DevOps & Infrastructure Evidence](https://github.com/jaxn-harvey/team-app/issues/32), [Development and Architecture](https://github.com/jaxn-harvey/team-app/issues/31))
     * Approved pull request
     * Updated ReadMe, adding links to project box evidence issues
     * Resized images to upload to MongoDB database through the website
-
-### 4/21/2026
   * Alex
      * Tested the program
      * Attempted to fix some errors.
