@@ -133,6 +133,7 @@
 ### 4/22/2026
   * Jackson
     * Added new credits to GCP billing account, will not have to worry about funding. See [#30](https://github.com/jaxn-harvey/team-app/issues/30)
+    * Communications with client [#40](https://github.com/jaxn-harvey/team-app/issues/40)
     * Edited site restaurant info such as phone numbers, operation hours. Noted some [bugs/issues.](https://github.com/jaxn-harvey/team-app/issues/41)
   * Kaden
     * Updated the ReadMe: [Add Evidence Directory section to README](https://github.com/jaxn-harvey/team-app/commit/a7e3af1edf924c4f10700f46b60b8eb66cc876e0)
