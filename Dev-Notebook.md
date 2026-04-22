@@ -129,4 +129,7 @@
     * Made summarized evidence issues: [#33 - Dev&Arch Demo Evidence](https://github.com/jaxn-harvey/team-app/issues/33), [#34 DevOps&Infra Demo Evidence](https://github.com/jaxn-harvey/team-app/issues/34), [#35 - Design Demo Evidence](https://github.com/jaxn-harvey/team-app/issues/35), [#36 - Experimental Demo Evidence](https://github.com/jaxn-harvey/team-app/issues/36), [#37 - Test&Reliability Demo Evidence](https://github.com/jaxn-harvey/team-app/issues/37)
     * Bug fixed delete crud function: [#38](https://github.com/jaxn-harvey/team-app/issues/38)
     * Both caused and fixed deployment errors, committed fixed code: [Fix: use unquoted heredoc to pass env vars to SSH](https://github.com/jaxn-harvey/team-app/commit/9a2a027a180192343743f870982649fc67bd36d9), [Fix deployment: handle initial clone and repo setup](https://github.com/jaxn-harvey/team-app/commit/700751f8cc01169b23ee493235093578d49c7d4b), [deploy error](https://github.com/jaxn-harvey/team-app/commit/06421bfcacfed6e45a66ee150b5d64b36e016dfa)
-      
+
+### 4/22/2026
+  * Jackson
+    * Added new credits to GCP billing account, will not have to worry about funding. See [#30](https://github.com/jaxn-harvey/team-app/issues/30)
